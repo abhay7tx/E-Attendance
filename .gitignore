@@ -1,0 +1,5 @@
+out/
+lib/
+attendance.db
+*.class
+.DS_Store
